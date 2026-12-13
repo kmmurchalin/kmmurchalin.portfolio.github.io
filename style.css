@@ -9,7 +9,7 @@
   --on-accent: #ffffff;
   --line: #e3e9f2;
   --radius: 14px;
-  --font: "Manrope", "Hind Siliguri", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font: "Manrope", system-ui, -apple-system, "Segoe UI", sans-serif;
 }
 
 :root[data-theme="dark"] {
@@ -22,9 +22,6 @@
   --on-accent: #0f1420;
   --line: #232c40;
 }
-
-/* Bengali reads better with a slightly taller line height */
-:root[lang="bn"] body { line-height: 1.8; }
 
 /* ---------- Base ---------- */
 *, *::before, *::after { box-sizing: border-box; }

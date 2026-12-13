@@ -11,7 +11,7 @@
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>👨‍💻</text></svg>">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -21,14 +21,13 @@
       <a href="#home" class="brand" aria-label="Home">KMN</a>
 
       <nav id="menu" class="menu" aria-label="Main">
-        <a href="#about" data-i18n="nav_about">About</a>
-        <a href="#skills" data-i18n="nav_skills">Skills</a>
-        <a href="#projects" data-i18n="nav_projects">Projects</a>
-        <a href="#contact" data-i18n="nav_contact">Contact</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
       </nav>
 
       <div class="tools">
-        <button id="langBtn" class="tool-btn" type="button" aria-label="Change language">বাংলা</button>
         <button id="themeBtn" class="tool-btn" type="button" aria-label="Toggle dark mode">🌙</button>
         <button id="menuBtn" class="tool-btn menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="menu">☰</button>
       </div>
@@ -41,14 +40,14 @@
     <section id="home" class="hero">
       <div class="container hero-grid">
         <div class="hero-text">
-          <p class="hello" data-i18n="hero_hello">Hi, I'm</p>
+          <p class="hello">Hi, I'm</p>
           <h1>K M Murchalin Nirghoy</h1>
-          <p class="role" data-i18n="hero_role">CSE student and beginner web developer</p>
-          <p class="lead" data-i18n="hero_lead">I study Computer Science and Engineering at Faridpur Engineering College, and I build small, practical web projects that solve real problems.</p>
+          <p class="role">CSE student and beginner web developer</p>
+          <p class="lead">I study Computer Science and Engineering at Faridpur Engineering College, and I build small, practical web projects that solve real problems.</p>
           <div class="actions">
-            <a class="btn primary" href="#projects" data-i18n="btn_work">See my work</a>
-            <a class="btn" href="cv.pdf" download data-i18n="btn_cv">Download CV</a>
-            <a class="btn ghost" href="#contact" data-i18n="btn_contact">Contact me</a>
+            <a class="btn primary" href="#projects">See my work</a>
+            <a class="btn" href="cv.pdf" download>Download CV</a>
+            <a class="btn ghost" href="#contact">Contact me</a>
           </div>
         </div>
 
@@ -61,22 +60,22 @@
     <!-- ABOUT -->
     <section id="about" class="section">
       <div class="container narrow">
-        <h2 data-i18n="about_title">About me</h2>
-        <p data-i18n="about_p1">I am a Computer Science and Engineering student at Faridpur Engineering College, passionate about technology, programming and problem-solving.</p>
-        <p data-i18n="about_p2">I enjoy learning new skills, building practical projects and exploring ideas that improve my knowledge and experience.</p>
+        <h2>About me</h2>
+        <p>I am a Computer Science and Engineering student at Faridpur Engineering College, passionate about technology, programming and problem-solving.</p>
+        <p>I enjoy learning new skills, building practical projects and exploring ideas that improve my knowledge and experience.</p>
 
         <dl class="facts">
           <div>
-            <dt data-i18n="fact_study">Studying</dt>
-            <dd data-i18n="fact_study_v">Computer Science and Engineering</dd>
+            <dt>Studying</dt>
+            <dd>Computer Science and Engineering</dd>
           </div>
           <div>
-            <dt data-i18n="fact_where">Institution</dt>
-            <dd data-i18n="fact_where_v">Faridpur Engineering College</dd>
+            <dt>Institution</dt>
+            <dd>Faridpur Engineering College</dd>
           </div>
           <div>
-            <dt data-i18n="fact_loc">Location</dt>
-            <dd data-i18n="fact_loc_v">Bangladesh</dd>
+            <dt>Location</dt>
+            <dd>Bangladesh</dd>
           </div>
         </dl>
       </div>
@@ -85,12 +84,12 @@
     <!-- SKILLS -->
     <section id="skills" class="section alt">
       <div class="container">
-        <h2 data-i18n="skills_title">Skills</h2>
-        <p class="sub" data-i18n="skills_sub">Tools and languages I use to learn and build.</p>
+        <h2>Skills</h2>
+        <p class="sub">Tools and languages I use to learn and build.</p>
 
         <div class="skill-groups">
           <div class="skill-group">
-            <h3 data-i18n="sk_web">Web</h3>
+            <h3>Web</h3>
             <ul class="chips">
               <li>HTML</li>
               <li>CSS</li>
@@ -98,14 +97,14 @@
             </ul>
           </div>
           <div class="skill-group">
-            <h3 data-i18n="sk_prog">Programming</h3>
+            <h3>Programming</h3>
             <ul class="chips">
               <li>C</li>
               <li>C++</li>
             </ul>
           </div>
           <div class="skill-group">
-            <h3 data-i18n="sk_tools">Tools</h3>
+            <h3>Tools</h3>
             <ul class="chips">
               <li>Google Apps Script</li>
               <li>Google Sheets</li>
@@ -119,13 +118,13 @@
     <!-- PROJECTS -->
     <section id="projects" class="section">
       <div class="container">
-        <h2 data-i18n="proj_title">Projects</h2>
-        <p class="sub" data-i18n="proj_sub">A project I built and published.</p>
+        <h2>Projects</h2>
+        <p class="sub">A project I built and published.</p>
 
         <article class="project">
           <div class="project-body">
             <h3>Hall Printing Service</h3>
-            <p data-i18n="proj1_desc">A web-based printing service platform where students can submit printing requests, manage print orders and track payments through a simple, user-friendly interface.</p>
+            <p>A web-based printing service platform where students can submit printing requests, manage print orders and track payments through a simple, user-friendly interface.</p>
             <ul class="chips small">
               <li>HTML</li>
               <li>CSS</li>
@@ -135,7 +134,7 @@
               <li>Google Drive</li>
             </ul>
             <div class="actions">
-              <a class="btn primary" href="https://hallprintingservice.github.io/" target="_blank" rel="noopener" data-i18n="btn_live">View live site</a>
+              <a class="btn primary" href="https://hallprintingservice.github.io/" target="_blank" rel="noopener">View live site</a>
             </div>
           </div>
         </article>
@@ -145,12 +144,12 @@
     <!-- CONTACT -->
     <section id="contact" class="section alt">
       <div class="container narrow">
-        <h2 data-i18n="contact_title">Contact</h2>
-        <p class="sub" data-i18n="contact_sub">Have a question or an idea? Reach out on any of these.</p>
+        <h2>Contact</h2>
+        <p class="sub">Have a question or an idea? Reach out on any of these.</p>
 
         <ul class="contact-list">
           <li>
-            <span data-i18n="c_email">Email</span>
+            <span>Email</span>
             <a href="mailto:kmmurchalin144@gmail.com">kmmurchalin144@gmail.com</a>
           </li>
           <li>
@@ -167,7 +166,7 @@
           </li>
           <li>
             <span>WhatsApp</span>
-            <a href="https://wa.me/8801521794786" target="_blank" rel="noopener" data-i18n="c_wa">Message on WhatsApp</a>
+            <a href="https://wa.me/8801521794786" target="_blank" rel="noopener">Message on WhatsApp</a>
           </li>
         </ul>
       </div>
@@ -177,7 +176,7 @@
 
   <footer class="footer">
     <div class="container">
-      <p>© <span id="year">2026</span> K M Murchalin Nirghoy. <span data-i18n="footer_note">Built with HTML, CSS and JavaScript.</span></p>
+      <p>© <span id="year">2026</span> K M Murchalin Nirghoy. Built with HTML, CSS and JavaScript.</p>
     </div>
   </footer>
 
